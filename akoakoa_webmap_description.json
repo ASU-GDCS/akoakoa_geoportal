@@ -4,10 +4,10 @@
   "ownerId": "3d477c079c01453282ddff2caef79af3",
   "orgId": "0OPQIK59PJJqLK0A",
   "created": 1734543853000,
-  "modified": 1790813920000,
+  "modified": 1790818357000,
   "guid": null,
   "name": null,
-  "title": "ʻĀkoʻakoʻa Web Map v3.0",
+  "title": "ʻĀkoʻakoʻa Web Map v3.1",
   "type": "Web Map",
   "typeKeywords": [
     "ArcGIS API for JavaScript",
@@ -60,10 +60,10 @@
   "numComments": 0,
   "numRatings": 0,
   "avgRating": 0,
-  "numViews": 4119,
+  "numViews": 4131,
   "scoreCompleteness": 50,
   "groupDesignations": null,
   "apiToken1ExpirationDate": -1,
   "apiToken2ExpirationDate": -1,
-  "lastViewed": 1790812800000
+  "lastViewed": 1790816400000
 }
