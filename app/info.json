@@ -1,0 +1,25 @@
+{
+  "created": 1741743517480,
+  "description": "",
+  "id": "0",
+  "modified": 1758823619728,
+  "owner": "nvaughn4_asu",
+  "tags": "",
+  "thumbnail": "thumbnail/thumbnail1734542102111.png",
+  "title": "ʻĀkoʻakoʻa Geoportal v3.2",
+  "type": "Web Experience",
+  "snippet": "Fixed layer indents",
+  "typeKeywords": [
+    "Web Experience",
+    "Ready To Use",
+    "JavaScript",
+    "status: Published",
+    "version:1.16.0",
+    "publishVersion:1.16.0"
+  ],
+  "portalUrl": "https://asu.maps.arcgis.com",
+  "username": "nvaughn4_asu",
+  "name": "ʻĀkoʻakoʻa Geoportal v3.2",
+  "isLocalApp": true,
+  "url": null
+}
