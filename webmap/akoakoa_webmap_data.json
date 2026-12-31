@@ -5587,7 +5587,7 @@
         },
         {
           "id": "19c35dc1f76-layer-64",
-          "title": "SGD Contaminaton Probablility",
+          "title": "SGD Contamination Probability",
           "url": "https://services3.arcgis.com/0OPQIK59PJJqLK0A/arcgis/rest/services/WHI_SGD_Contaminaton_Probablility/FeatureServer/0",
           "visibility": false,
           "itemId": "3d0c85adcf5c4d17a696c5985b28ee69",
@@ -13727,7 +13727,399 @@
                 "visible": true
               }
             ],
-            "title": "WHI SGD Contaminaton Probablility"
+            "title": "WHI SGD Contamination Probability"
+          }
+        },
+        {
+          "id": "19c9f3a51b0-layer-906",
+          "title": "Shoreline Sampling Results",
+          "url": "https://asu-gdcs.github.io/akk_water_quality/data/akk_wq_summary.geojson",
+          "visibility": false,
+          "layerType": "GeoJSON",
+          "layerDefinition": {
+            "drawingInfo": {
+              "renderer": {
+                "type": "uniqueValue",
+                "valueExpression": "// Shows main sites when zoomed out and subsites when zoomed in, colored by the share of\n// bacteria samples above 35 MPN. Give \"hidden\" no symbol, so those points are not drawn.\nvar level = IIf($view.scale > 18000, \"main\", \"site\");\nif ($feature.level != level) { return \"hidden\"; }\nvar elevated = $feature.fib_pct_elevated;\nif (IsEmpty(elevated)) { return \"untested\"; }\nreturn When(elevated == 0, \"none\", elevated <= 20, \"some\", \"high\");\n",
+                "valueExpressionTitle": "Bacteria samples above 35 MPN",
+                "uniqueValueGroups": [
+                  {
+                    "classes": [
+                      {
+                        "label": "0%",
+                        "symbol": {
+                          "type": "esriSMS",
+                          "style": "esriSMSCircle",
+                          "color": [
+                            71,
+                            212,
+                            90,
+                            255
+                          ],
+                          "size": 13,
+                          "angle": 0,
+                          "xoffset": 0,
+                          "yoffset": 0,
+                          "outline": {
+                            "type": "esriSLS",
+                            "style": "esriSLSSolid",
+                            "color": [
+                              255,
+                              255,
+                              255,
+                              255
+                            ],
+                            "width": 1.5
+                          }
+                        },
+                        "values": [
+                          [
+                            "none"
+                          ]
+                        ]
+                      },
+                      {
+                        "label": "1–20%",
+                        "symbol": {
+                          "type": "esriSMS",
+                          "style": "esriSMSCircle",
+                          "color": [
+                            255,
+                            153,
+                            0,
+                            255
+                          ],
+                          "size": 13,
+                          "angle": 0,
+                          "xoffset": 0,
+                          "yoffset": 0,
+                          "outline": {
+                            "type": "esriSLS",
+                            "style": "esriSLSSolid",
+                            "color": [
+                              255,
+                              255,
+                              255,
+                              255
+                            ],
+                            "width": 1.5
+                          }
+                        },
+                        "values": [
+                          [
+                            "some"
+                          ]
+                        ]
+                      },
+                      {
+                        "label": "Over 20%",
+                        "symbol": {
+                          "type": "esriSMS",
+                          "style": "esriSMSCircle",
+                          "color": [
+                            230,
+                            40,
+                            40,
+                            255
+                          ],
+                          "size": 13,
+                          "angle": 0,
+                          "xoffset": 0,
+                          "yoffset": 0,
+                          "outline": {
+                            "type": "esriSLS",
+                            "style": "esriSLSSolid",
+                            "color": [
+                              255,
+                              255,
+                              255,
+                              255
+                            ],
+                            "width": 1.5
+                          }
+                        },
+                        "values": [
+                          [
+                            "high"
+                          ]
+                        ]
+                      },
+                      {
+                        "label": "Not tested",
+                        "symbol": {
+                          "type": "esriSMS",
+                          "style": "esriSMSCircle",
+                          "color": [
+                            150,
+                            150,
+                            150,
+                            255
+                          ],
+                          "size": 13,
+                          "angle": 0,
+                          "xoffset": 0,
+                          "yoffset": 0,
+                          "outline": {
+                            "type": "esriSLS",
+                            "style": "esriSLSSolid",
+                            "color": [
+                              255,
+                              255,
+                              255,
+                              255
+                            ],
+                            "width": 1.5
+                          }
+                        },
+                        "values": [
+                          [
+                            "untested"
+                          ]
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "uniqueValueInfos": [
+                  {
+                    "label": "0%",
+                    "symbol": {
+                      "type": "esriSMS",
+                      "style": "esriSMSCircle",
+                      "color": [
+                        71,
+                        212,
+                        90,
+                        255
+                      ],
+                      "size": 13,
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "outline": {
+                        "type": "esriSLS",
+                        "style": "esriSLSSolid",
+                        "color": [
+                          255,
+                          255,
+                          255,
+                          255
+                        ],
+                        "width": 1.5
+                      }
+                    },
+                    "value": "none"
+                  },
+                  {
+                    "label": "1–20%",
+                    "symbol": {
+                      "type": "esriSMS",
+                      "style": "esriSMSCircle",
+                      "color": [
+                        255,
+                        153,
+                        0,
+                        255
+                      ],
+                      "size": 13,
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "outline": {
+                        "type": "esriSLS",
+                        "style": "esriSLSSolid",
+                        "color": [
+                          255,
+                          255,
+                          255,
+                          255
+                        ],
+                        "width": 1.5
+                      }
+                    },
+                    "value": "some"
+                  },
+                  {
+                    "label": "Over 20%",
+                    "symbol": {
+                      "type": "esriSMS",
+                      "style": "esriSMSCircle",
+                      "color": [
+                        230,
+                        40,
+                        40,
+                        255
+                      ],
+                      "size": 13,
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "outline": {
+                        "type": "esriSLS",
+                        "style": "esriSLSSolid",
+                        "color": [
+                          255,
+                          255,
+                          255,
+                          255
+                        ],
+                        "width": 1.5
+                      }
+                    },
+                    "value": "high"
+                  },
+                  {
+                    "label": "Not tested",
+                    "symbol": {
+                      "type": "esriSMS",
+                      "style": "esriSMSCircle",
+                      "color": [
+                        150,
+                        150,
+                        150,
+                        255
+                      ],
+                      "size": 13,
+                      "angle": 0,
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "outline": {
+                        "type": "esriSLS",
+                        "style": "esriSLSSolid",
+                        "color": [
+                          255,
+                          255,
+                          255,
+                          255
+                        ],
+                        "width": 1.5
+                      }
+                    },
+                    "value": "untested"
+                  }
+                ]
+              }
+            }
+          },
+          "popupInfo": {
+            "title": "{title}",
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<p>{period}, {location_events} sampling events</p>\n<table style='width:100%; border-collapse:collapse; text-align:center;'>\n  <tr>\n    <th style='border:1px solid #999; padding:4px;'>Bacteria (MPN)</th>\n    <th style='border:1px solid #999; padding:4px;'>0</th>\n    <th style='border:1px solid #999; padding:4px;'>0–35</th>\n    <th style='border:1px solid #999; padding:4px;'>&gt; 35</th>\n  </tr>\n  <tr>\n    <td style='border:1px solid #999; padding:4px;'>% of {fib_samples} samples</td>\n    <td style='border:1px solid #999; padding:4px; background-color:#47d45a; color:#000;'>{fib_pct_nondetect}%</td>\n    <td style='border:1px solid #999; padding:4px; background-color:#ff9900; color:#000;'>{fib_pct_positive}%</td>\n    <td style='border:1px solid #999; padding:4px; background-color:#ff8080; color:#000;'>{fib_pct_elevated}%</td>\n  </tr>\n  <tr>\n    <th style='border:1px solid #999; padding:4px;'>Nitrate (ppm)</th>\n    <th style='border:1px solid #999; padding:4px;'>Avg</th>\n    <th style='border:1px solid #999; padding:4px;'>Low</th>\n    <th style='border:1px solid #999; padding:4px;'>High</th>\n  </tr>\n  <tr>\n    <td style='border:1px solid #999; padding:4px;'>{no3_samples} samples</td>\n    <td style='border:1px solid #999; padding:4px;'>{no3_avg}</td>\n    <td style='border:1px solid #999; padding:4px;'>{no3_low}</td>\n    <td style='border:1px solid #999; padding:4px;'>{no3_high}</td>\n  </tr>\n</table>\n<p>Elevated: bacteria above 35 MPN, nitrate above 2 ppm.</p>\n<p><a href='{report_url}' target='_blank' rel='nofollow ugc noopener noreferrer'>Open the full report (PDF)</a></p>\n"
+              }
+            ],
+            "description": "<p>{period}, {location_events} sampling events</p>\n<table style='width:100%; border-collapse:collapse; text-align:center;'>\n  <tr>\n    <th style='border:1px solid #999; padding:4px;'>Bacteria (MPN)</th>\n    <th style='border:1px solid #999; padding:4px;'>0</th>\n    <th style='border:1px solid #999; padding:4px;'>0–35</th>\n    <th style='border:1px solid #999; padding:4px;'>&gt; 35</th>\n  </tr>\n  <tr>\n    <td style='border:1px solid #999; padding:4px;'>% of {fib_samples} samples</td>\n    <td style='border:1px solid #999; padding:4px; background-color:#47d45a; color:#000;'>{fib_pct_nondetect}%</td>\n    <td style='border:1px solid #999; padding:4px; background-color:#ff9900; color:#000;'>{fib_pct_positive}%</td>\n    <td style='border:1px solid #999; padding:4px; background-color:#ff8080; color:#000;'>{fib_pct_elevated}%</td>\n  </tr>\n  <tr>\n    <th style='border:1px solid #999; padding:4px;'>Nitrate (ppm)</th>\n    <th style='border:1px solid #999; padding:4px;'>Avg</th>\n    <th style='border:1px solid #999; padding:4px;'>Low</th>\n    <th style='border:1px solid #999; padding:4px;'>High</th>\n  </tr>\n  <tr>\n    <td style='border:1px solid #999; padding:4px;'>{no3_samples} samples</td>\n    <td style='border:1px solid #999; padding:4px;'>{no3_avg}</td>\n    <td style='border:1px solid #999; padding:4px;'>{no3_low}</td>\n    <td style='border:1px solid #999; padding:4px;'>{no3_high}</td>\n  </tr>\n</table>\n<p>Elevated: bacteria above 35 MPN, nitrate above 2 ppm.</p>\n<p><a href='{report_url}' target='_blank' rel='nofollow ugc noopener noreferrer'>Open the full report (PDF)</a></p>\n",
+            "fieldInfos": [
+              {
+                "fieldName": "no3_avg",
+                "isEditable": false,
+                "label": "no3_avg",
+                "visible": true,
+                "format": {
+                  "digitSeparator": true,
+                  "places": 1
+                }
+              },
+              {
+                "fieldName": "no3_low",
+                "isEditable": false,
+                "label": "no3_low",
+                "visible": true,
+                "format": {
+                  "digitSeparator": true,
+                  "places": 1
+                }
+              },
+              {
+                "fieldName": "no3_high",
+                "isEditable": false,
+                "label": "no3_high",
+                "visible": true,
+                "format": {
+                  "digitSeparator": true,
+                  "places": 1
+                }
+              },
+              {
+                "fieldName": "fib_pct_nondetect",
+                "isEditable": false,
+                "label": "fib_pct_nondetect",
+                "visible": true,
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                }
+              },
+              {
+                "fieldName": "fib_pct_positive",
+                "isEditable": false,
+                "label": "fib_pct_positive",
+                "visible": true,
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                }
+              },
+              {
+                "fieldName": "fib_pct_elevated",
+                "isEditable": false,
+                "label": "fib_pct_elevated",
+                "visible": true,
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                }
+              },
+              {
+                "fieldName": "fib_samples",
+                "isEditable": false,
+                "label": "fib_samples",
+                "visible": true,
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                }
+              },
+              {
+                "fieldName": "no3_samples",
+                "isEditable": false,
+                "label": "no3_samples",
+                "visible": true,
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                }
+              },
+              {
+                "fieldName": "location_events",
+                "isEditable": false,
+                "label": "location_events",
+                "visible": true,
+                "format": {
+                  "digitSeparator": true,
+                  "places": 0
+                }
+              },
+              {
+                "fieldName": "period",
+                "isEditable": false,
+                "label": "period",
+                "visible": true
+              },
+              {
+                "fieldName": "report_url",
+                "isEditable": false,
+                "label": "report_url",
+                "visible": true
+              },
+              {
+                "fieldName": "title",
+                "isEditable": false,
+                "label": "title",
+                "visible": true
+              }
+            ]
           }
         },
         {
