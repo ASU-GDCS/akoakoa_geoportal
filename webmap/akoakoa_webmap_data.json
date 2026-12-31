@@ -13740,7 +13740,7 @@
             "drawingInfo": {
               "renderer": {
                 "type": "uniqueValue",
-                "valueExpression": "// Shows main sites when zoomed out and subsites when zoomed in, colored by the share of\n// bacteria samples above 35 MPN. Give \"hidden\" no symbol, so those points are not drawn.\nvar level = IIf($view.scale > 18000, \"main\", \"site\");\nif ($feature.level != level) { return \"hidden\"; }\nvar elevated = $feature.fib_pct_elevated;\nif (IsEmpty(elevated)) { return \"untested\"; }\nreturn When(elevated == 0, \"none\", elevated <= 20, \"some\", \"high\");\n",
+                "valueExpression": "// Shows main sites when zoomed out and subsites when zoomed in, colored by the share of\n// bacteria samples above 35 MPN. Give \"hidden\" no symbol, so those points are not drawn.\nvar level = IIf($view.scale > 50000, \"main\", \"site\");\nif ($feature.level != level) { return \"hidden\"; }\nvar elevated = $feature.fib_pct_elevated;\nif (IsEmpty(elevated)) { return \"untested\"; }\nreturn When(elevated == 0, \"none\", elevated <= 20, \"some\", \"high\");\n",
                 "valueExpressionTitle": "Bacteria samples above 35 MPN",
                 "uniqueValueGroups": [
                   {
