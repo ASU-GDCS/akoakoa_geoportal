@@ -1,0 +1,3 @@
+# Built files stay in /build so git shows only real changes. index.html still asks for them
+# under a new /cdn/<number>/ each release, so browsers do not reuse old cached copies.
+/cdn/:number/* /build/:splat 200
