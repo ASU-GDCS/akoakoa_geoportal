@@ -1,0 +1,69 @@
+{
+  "id": "4c4ad2303aef4014b3ce6da2e70c0ef8",
+  "owner": "nvaughn4_asu",
+  "ownerId": "3d477c079c01453282ddff2caef79af3",
+  "orgId": "0OPQIK59PJJqLK0A",
+  "created": 1734543853000,
+  "modified": 1790818357000,
+  "guid": null,
+  "name": null,
+  "title": "ʻĀkoʻakoʻa Web Map v3.1",
+  "type": "Web Map",
+  "typeKeywords": [
+    "ArcGIS API for JavaScript",
+    "ArcGIS Online",
+    "Collector",
+    "Data Editing",
+    "Explorer Web Map",
+    "Map",
+    "Online Map",
+    "Web Map"
+  ],
+  "description": "",
+  "tags": [
+    "Coral"
+  ],
+  "snippet": "﻿Welcome to ʻĀkoʻakoʻa's  Coral Insight App – your window into Hawaiʻi's coral reefs. ﻿\nDive into the beauty of these ecosystems, exploring raster and vector coral data with ease. Tailor your experience by selecting feature layers, and play an active role in conservation by reporting bleaching events directly through the app. \nOur mission is to unite West Hawaiʻi's diverse communities, empowering them with the best available science and cultural teachings to consciously act on their interconnected relationship with coral reefs. Join us in safeguarding these vulnerable ecosystems from the threats of warming oceans, coastal pollution, and over-fishing. Together, let's ensure a sustainable future for West Hawaiʻi's coral reefs.",
+  "thumbnail": "thumbnail/ago_downloaded.png",
+  "documentation": null,
+  "extent": [
+    [
+      -156.0526379333259,
+      19.57581389875165
+    ],
+    [
+      -155.93247496945892,
+      19.7087085426554
+    ]
+  ],
+  "categories": [],
+  "spatialReference": "{\"latestWkid\":3857,\"wkid\":102100}",
+  "accessInformation": "",
+  "classification": null,
+  "licenseInfo": "",
+  "culture": "en-us",
+  "properties": null,
+  "advancedSettings": null,
+  "url": "",
+  "proxyFilter": null,
+  "access": "public",
+  "size": 813527,
+  "subInfo": 0,
+  "appCategories": [],
+  "industries": [],
+  "languages": [],
+  "largeThumbnail": null,
+  "banner": null,
+  "screenshots": [],
+  "listed": false,
+  "commentsEnabled": false,
+  "numComments": 0,
+  "numRatings": 0,
+  "avgRating": 0,
+  "numViews": 4131,
+  "scoreCompleteness": 50,
+  "groupDesignations": null,
+  "apiToken1ExpirationDate": -1,
+  "apiToken2ExpirationDate": -1,
+  "lastViewed": 1790816400000
+}
