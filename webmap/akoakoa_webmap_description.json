@@ -1,13 +1,13 @@
 {
-  "id": "4c4ad2303aef4014b3ce6da2e70c0ef8",
+  "id": "19194a8b7584436594723bc145d2c8ef",
   "owner": "nvaughn4_asu",
   "ownerId": "3d477c079c01453282ddff2caef79af3",
   "orgId": "0OPQIK59PJJqLK0A",
-  "created": 1734543853000,
-  "modified": 1790818357000,
+  "created": 1798677889000,
+  "modified": 1798680851000,
   "guid": null,
   "name": null,
-  "title": "ʻĀkoʻakoʻa Web Map v3.1",
+  "title": "ʻĀkoʻakoʻa Web Map v3.3",
   "type": "Web Map",
   "typeKeywords": [
     "ArcGIS API for JavaScript",
@@ -19,7 +19,7 @@
     "Online Map",
     "Web Map"
   ],
-  "description": "",
+  "description": null,
   "tags": [
     "Coral"
   ],
@@ -28,26 +28,26 @@
   "documentation": null,
   "extent": [
     [
-      -156.0526379333259,
-      19.57581389875165
+      -156.07744300229564,
+      19.57395388752745
     ],
     [
-      -155.93247496945892,
-      19.7087085426554
+      -155.90766990048922,
+      19.71056699318711
     ]
   ],
   "categories": [],
-  "spatialReference": "{\"latestWkid\":3857,\"wkid\":102100}",
-  "accessInformation": "",
+  "spatialReference": null,
+  "accessInformation": null,
   "classification": null,
-  "licenseInfo": "",
+  "licenseInfo": null,
   "culture": "en-us",
   "properties": null,
   "advancedSettings": null,
-  "url": "",
+  "url": null,
   "proxyFilter": null,
   "access": "public",
-  "size": 813527,
+  "size": 821190,
   "subInfo": 0,
   "appCategories": [],
   "industries": [],
